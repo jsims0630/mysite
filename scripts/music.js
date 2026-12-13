@@ -58,3 +58,12 @@ window.addEventListener("pagehide", function () {
     sessionStorage.setItem("musicVolume", music.volume);
     sessionStorage.setItem("musicMuted", music.muted);
 });
+
+// Start music after the visitor's first interaction
+document.addEventListener("click", function () {
+    if (music.paused && sessionStorage.getItem("musicPlaying") !== "false") {
+        music.play().catch(function (error) {
+            console.log("Playback blocked:", error);
+        });
+    }
+}, { once: true });
