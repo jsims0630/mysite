@@ -1,0 +1,266 @@
+/* CSS reset */
+body, header, nav, main, footer, h1, h2, h3, figure { 
+    margin: 0; 
+    padding: 0; 
+}
+
+/* Body and shared page layout */
+body { 
+    background: #000; 
+    color: #d3d3d3; 
+    font-family: Arial, sans-serif; 
+    line-height: 1.6; 
+}
+#container { 
+    width: 82%; 
+    max-width: 1100px; 
+    margin: 24px auto; 
+    background: #080c09; 
+    border: 1px solid #444; 
+    position: relative; 
+}
+header, footer { 
+    text-align: center; 
+    padding: 20px; 
+}
+header h1 { 
+    color: #00ff41; 
+    font-family: 'Courier New', monospace; 
+    letter-spacing: 4px; 
+}
+header p, h3, .signal { 
+    color: #80c990; 
+    font-family: 'Courier New', monospace; 
+}
+nav { 
+    border-top: 1px solid #444; 
+    border-bottom: 1px solid #444; 
+}
+nav ul { 
+    list-style: none; 
+    padding: 0; 
+    margin: 0; 
+    text-align: center; 
+}
+nav li { 
+    display: inline-block; 
+    margin: 5px 2px; 
+}
+nav a { 
+    display: block; 
+    color: #00ff41; 
+    padding: 12px 16px; 
+    text-decoration: none; 
+    border-radius: 999px; 
+}
+nav a:hover, nav a:focus, nav a[aria-current="page"] { 
+    background: #15351e; 
+    color: #fff; 
+}
+
+/* Red Pill: My Resume */
+nav a[href="resume.html"]:hover,
+nav a[href="resume.html"]:focus,
+nav a[href="resume.html"][aria-current="page"] {
+    background: #a51d2d;
+    color: #fff;
+}
+
+/* Blue Pill: My Interests */
+nav a[href="interests.html"]:hover,
+nav a[href="interests.html"]:focus,
+nav a[href="interests.html"][aria-current="page"] {
+    background: #174ca0;
+    color: #fff;
+}
+nav a:focus-visible { 
+    outline: 2px solid #fff; 
+    outline-offset: 2px; 
+}
+
+/* Red and Blue Pill links in the page text */
+.red-text { 
+    color: #ff808b; 
+    font-weight: bold; 
+}
+.blue-text { 
+    color: #83baff; 
+    font-weight: bold; 
+}
+main { 
+    padding: 24px; 
+}
+h2 { 
+    color: #00ff41; 
+    font-family: 'Courier New', monospace; 
+}
+h2 { 
+    margin-bottom: 20px; 
+    border-bottom: 1px solid #356341; 
+}
+img { 
+    width: 100%; 
+    display: block; 
+    border: 1px solid #444; 
+    box-sizing: border-box; 
+}
+figcaption { 
+    text-align: center; 
+    font-size: .9em; 
+    padding: 5px; 
+}
+figure { 
+    margin-bottom: 16px; 
+}
+footer { 
+    border-top: 1px solid #444; 
+    font-size: .85em; 
+}
+
+/* Style rules for the background music player */
+.audio-player {
+    text-align: center;
+    margin: 15px auto;
+}
+
+.audio-player p {
+    color: #00ff41;
+    font-size: 0.9em;
+    font-weight: bold;
+}
+
+.audio-player audio {
+    display: block;
+    width: 100%;
+    max-width: 350px;
+    margin: 10px auto;
+}
+
+/* Page grids */
+.home-grid { 
+    display: grid; 
+    grid-template-columns: 2fr 3fr; 
+    gap: 20px; 
+}
+.story-grid { 
+    display: grid; 
+    grid-template-columns: 3fr 2fr; 
+    gap: 20px; align-items: start; 
+    margin-bottom: 20px; 
+}
+.interest-grid { 
+    display: grid; 
+    grid-template-columns: auto auto; 
+    gap: 20px; 
+}
+.interest-grid section { 
+    border: 1px solid #444; 
+    padding: 16px; 
+}
+.photo-grid { 
+    display: grid; 
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 15px; 
+}
+.resume-grid { 
+    display: grid; 
+    grid-template-columns: 1fr 4fr; 
+}
+.resume-grid > div { 
+    border: 1px solid #444; 
+    padding: 12px; 
+}
+.resume-label, .date { 
+    background: #102016; 
+    color: #9de9aa; 
+}
+
+/* Optional Matrix animation: decorative, behind the content */
+.rain { 
+    position: fixed; 
+    inset: 0; overflow: hidden; 
+    pointer-events: none; 
+}
+.stream { 
+    position: absolute; 
+    top: -100%; 
+    color: #00ff41; 
+    opacity: .25; 
+    font: 16px/1.5 'Courier New', monospace; 
+    animation: fall 18s linear infinite; 
+}
+
+@keyframes fall { 
+    from { 
+        top: -100%; 
+    } 
+    to { 
+        top: 100%; 
+    } 
+}
+.stream0 { 
+    left: 1%; 
+    animation-duration: 13s; 
+    animation-delay: -12s; 
+}
+.stream1 { 
+    left: 3%; 
+    animation-duration: 21s; 
+    animation-delay: -10s; 
+}
+.stream2 { 
+    left: 5%; 
+    animation-duration: 15s; 
+    animation-delay: -2s; 
+}
+.stream3 { 
+    left: 7%; 
+    animation-duration: 18s; 
+    animation-delay: -6s; 
+}
+.stream4 { 
+    left: 92%; 
+    animation-duration: 21s; 
+    animation-delay: -24s; 
+}
+.stream5 { 
+    left: 94%; 
+    animation-duration: 15s; 
+    animation-delay: -1s; 
+}
+.stream6 { 
+    left: 96%; 
+    animation-duration: 16s; 
+    animation-delay: -22s; 
+}
+.stream7 { 
+    left: 98%; 
+    animation-duration: 15s; 
+    animation-delay: -3s; 
+}
+
+/* Responsive layout and accessibility */
+@media screen and (max-width: 700px) {
+    #container { width: 94%; 
+    }
+    main { 
+        padding: 14px; 
+    }
+    .home-grid, .story-grid, .interest-grid { 
+        grid-template-columns: 1fr; 
+    }
+    .photo-grid { 
+        grid-template-columns: 1fr 1fr; 
+    }
+    .resume-grid { 
+        grid-template-columns: 1fr 2fr; 
+    }
+    .rain { 
+        display: none; 
+    }
+}
+@media (prefers-reduced-motion: reduce) { 
+    .rain { 
+        display: none; 
+    } 
+}
