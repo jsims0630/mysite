@@ -30,11 +30,11 @@ header h1 {
 }
 header p, h3, .signal { 
     color: #80c990; 
-    font-family: 'Courier New', monospace; 
+    font-family: 'Courier New', monospace;
+    padding: 3% 0% 1% 0%; 
 }
 nav { 
     border-top: 1px solid #444; 
-    border-bottom: 1px solid #444; 
     background-color: #000000;
     position: sticky;
     top: 0;
@@ -99,8 +99,6 @@ main {
 h2 { 
     color: #00ff41; 
     font-family: 'Courier New', monospace; 
-}
-h2 { 
     margin-bottom: 20px; 
     border-bottom: 1px solid #356341; 
 }
@@ -143,6 +141,10 @@ footer {
 }
 
 /* Page grids */
+.mypath-grid {
+    max-width: 800px;
+    margin: 20px auto;
+}
 .home-grid { 
     display: grid; 
     grid-template-columns: 2fr 3fr; 
@@ -151,7 +153,8 @@ footer {
 .story-grid { 
     display: grid; 
     grid-template-columns: 3fr 2fr; 
-    gap: 20px; align-items: start; 
+    gap: 20px; 
+    align-items: start; 
     margin-bottom: 20px; 
 }
 .interest-grid { 
@@ -163,10 +166,16 @@ footer {
     border: 1px solid #444; 
     padding: 16px; 
 }
+.interest {
+    color: #9de9aa;
+}
 .photo-grid { 
     display: grid; 
-    grid-template-columns: repeat(4, 1fr); 
+    grid-template-columns: repeat(3, 1fr); 
     gap: 15px; 
+}
+.photo-grid figure:last-child {
+    grid-column: 1 / -1;
 }
 .resume-grid { 
     display: grid; 
@@ -184,7 +193,8 @@ footer {
 /* Optional Matrix animation: decorative, behind the content */
 .rain { 
     position: fixed; 
-    inset: 0; overflow: hidden; 
+    inset: 0; 
+    overflow: hidden; 
     pointer-events: none; 
 }
 .stream { 
@@ -248,6 +258,14 @@ footer {
 /* Responsive layout and accessibility */
 @media screen and (max-width: 700px) {
     #container { width: 94%; 
+    }
+    nav a {
+        padding: 8px 10px;
+        font-size: 0.85em;
+    }
+    header h1 {
+        font-size: 1.5em;
+        letter-spacing: 2px;
     }
     main { 
         padding: 14px; 
