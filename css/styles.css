@@ -35,6 +35,12 @@ header p, h3, .signal {
 nav { 
     border-top: 1px solid #444; 
     border-bottom: 1px solid #444; 
+    background-color: #000000;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid #00ff41;
+    box-shadow: 0 4px 10px rgba(0, 255, 65, 0.15);
 }
 nav ul { 
     list-style: none; 
